@@ -1,0 +1,15 @@
+{
+  "name": "retrieval-agent-class",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@huggingface/transformers": "^3",
+    "langchain": "^1",
+    "@langchain/core": "^1",
+    "@langchain/openai": "^1",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "tsx": "^4"
+  }
+}
